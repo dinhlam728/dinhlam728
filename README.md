@@ -16,10 +16,10 @@
 **Databases**
 
 <p>
-  <img src="./assets/databases.svg" alt="MySQL, MongoDB (basic), PostgreSQL (basic), Microsoft SQL Server" />
+  <img src="./assets/databases.svg" alt="MySQL, MongoDB, PostgreSQL, Microsoft SQL Server" />
 </p>
 
-**Frontend (supporting skills)**
+**Frontend**
 
 <p>
   <img src="./assets/frontend-languages.svg" alt="React, TypeScript, JavaScript" />
@@ -38,14 +38,11 @@
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=dinhlam728&amp;show_icons=true&amp;hide_rank=true&amp;theme=github_dark&amp;card_width=360" />
-    <img width="360" src="https://github-stats-extended.vercel.app/api?username=dinhlam728&amp;show_icons=true&amp;hide_rank=true&amp;theme=default&amp;card_width=360" alt="GitHub statistics for dinhlam728" />
+    <img width="350" align="top" src="https://github-stats-extended.vercel.app/api?username=dinhlam728&amp;show_icons=true&amp;hide_rank=true&amp;theme=default&amp;card_width=360" alt="GitHub statistics for dinhlam728" />
   </picture>
-</p>
-
-<p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=dinhlam728&amp;layout=compact&amp;langs_count=5&amp;theme=github_dark&amp;card_width=360" />
-    <img width="360" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dinhlam728&amp;layout=compact&amp;langs_count=5&amp;theme=default&amp;card_width=360" alt="Most used languages across public repositories" />
+    <img width="350" align="top" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dinhlam728&amp;layout=compact&amp;langs_count=5&amp;theme=default&amp;card_width=360" alt="Most used languages across public repositories" />
   </picture>
 </p>
 
