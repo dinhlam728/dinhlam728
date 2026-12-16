@@ -17,8 +17,7 @@
 **Databases**
 
 <p>
-  <img width="132" src="https://skillicons.dev/icons?i=mysql,mongodb,postgres&amp;theme=dark" alt="MySQL, MongoDB, PostgreSQL" />
-  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-A6262E?style=flat-square" alt="Microsoft SQL Server" />
+  <img height="40" src="https://skill-icons-v2.vercel.app/api/icons?i=mysql,mongodb,postgres,sqlserver&amp;theme=dark" alt="MySQL, MongoDB, PostgreSQL, Microsoft SQL Server" />
   <br />
   <sub>MongoDB and PostgreSQL (basic)</sub>
 </p>
@@ -26,13 +25,15 @@
 **Frontend (supporting skills)**
 
 <p>
-  <img width="272" src="https://skillicons.dev/icons?i=react,ts,js,html,css,bootstrap&amp;theme=dark" alt="React, TypeScript, JavaScript, HTML, CSS, Bootstrap" />
+  <img height="40" src="https://skillicons.dev/icons?i=react&amp;theme=dark" alt="React" />
+  <img height="40" src="./assets/ts-js.svg" alt="TypeScript and JavaScript" />
+  <img height="40" src="https://skillicons.dev/icons?i=html,css,bootstrap&amp;theme=dark" alt="HTML, CSS, Bootstrap" />
 </p>
 
 **Development Tools**
 
 <p>
-  <img width="272" src="https://skillicons.dev/icons?i=maven,git,githubactions,postman,idea,vscode&amp;theme=dark" alt="Maven, Git, GitHub Actions, Postman, IntelliJ IDEA, Visual Studio Code" />
+  <img height="40" src="https://skill-icons-v2.vercel.app/api/icons?i=maven,git,swagger,postman,idea,vscode&amp;theme=dark" alt="Maven, Git, Swagger, Postman, IntelliJ IDEA, Visual Studio Code" />
 </p>
 
 ## GitHub Stats
@@ -57,5 +58,3 @@
     <img width="440" src="https://github-contributor-stats.vercel.app/api?username=dinhlam728&amp;limit=5&amp;theme=default&amp;combine_all_yearly_contributions=true&amp;hide_contributor_rank=false&amp;order_by=contributions&amp;custom_title=Top%20Contributed%20Repos" alt="Top five public repositories by contribution rank for dinhlam728" />
   </picture>
 </p>
-
-[Contribution activity on GitHub](https://github.com/dinhlam728?tab=overview)
