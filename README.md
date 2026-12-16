@@ -1,64 +1,86 @@
-## 🌐 Socials
+## Socials
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dinhlam728)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dinhlam728@gmail.com)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/lamtd.34)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dinhlam728)
+[![Gmail](https://img.shields.io/badge/Gmail-334155?style=flat-square&logo=gmail&logoColor=white)](mailto:dinhlam728@gmail.com)
+[![Facebook](https://img.shields.io/badge/Facebook-334155?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/lamtd.34)
 
-## 💻 Tech Stack
+## Tech Stack
 
-**Backend**
+### Backend
 
-![Java, Spring, Hibernate](https://skillicons.dev/icons?i=java,spring,hibernate)
+![Java, Spring, Hibernate, Maven](https://skillicons.dev/icons?i=java,spring,hibernate,maven&theme=dark)
 
-Java · Spring Boot · Spring Framework · Spring Data JPA · Spring MVC · Hibernate · RESTful APIs · Lombok
+**Java · Spring Boot · Spring MVC · Spring Data JPA · Hibernate · Spring Security**
 
-**Databases**
+REST APIs · JWT · Flyway · Spring JDBC · Lombok
 
-![MySQL, MongoDB, PostgreSQL](https://skillicons.dev/icons?i=mysql,mongodb,postgres)
-![SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge)
+### Databases
 
-MySQL · SQL Server · MongoDB (basic) · PostgreSQL (basic)
+MySQL · Microsoft SQL Server · MongoDB (basic) · PostgreSQL (basic)
 
-**Frontend**
+### Frontend (supporting skills)
 
-![JavaScript, TypeScript, React, HTML, CSS, Bootstrap](https://skillicons.dev/icons?i=js,ts,react,html,css,bootstrap)
+React · TypeScript · JavaScript · HTML · CSS · Bootstrap · React Router · Thymeleaf
 
-JavaScript · TypeScript · React · HTML · CSS · React Bootstrap
+### Development Tools
 
-**Development Tools**
+Maven · JUnit · Git · GitHub · GitHub Actions · GitHub Desktop · Postman · IntelliJ IDEA · VS Code
 
-![Git, GitHub, Postman, IntelliJ IDEA, VS Code](https://skillicons.dev/icons?i=git,github,postman,idea,vscode)
+### Backend Knowledge
 
-**Backend Knowledge**
+- **Spring and persistence** — IoC, dependency injection, MVC, JPA mapping, ORM
+- **API design** — DTOs, validation, centralized error handling, filtering, pagination, sorting
+- **API security and testing** — Authentication, role-based authorization, integration testing
+- **Coursework** — OpenAPI/Swagger, API versioning, Spring Data MongoDB
 
-- Spring Core: IoC, Dependency Injection, MVC
-- Data Access: ORM, JPA, Spring JDBC, SQL
-- API Development: REST, DTOs, centralized exception handling
-- API Security: Authentication, Authorization
-- Coursework: OpenAPI/Swagger, pagination, sorting, API versioning, API testing, Spring Data MongoDB
-
-## 📌 Projects
-
-### [WareMap](https://github.com/DucHM2410/WAREMAP)
-
-Smart 3D warehouse management and visual location system featuring FEFO tracking, a 3D builder, dual QR scanning and in-transit inventory management.
+## Projects
 
 ### [TalentHub](https://github.com/dinhlam728/TalentHub)
 
-Job management application with authentication and job management features.
+An applicant tracking system in development for a single company. The backend handles candidate accounts, recruiter job postings, and public job search. Candidate profiles and applications are planned.
 
-### TALLT — Software Marketplace
+**Stack** · Java 25, Spring Boot 4, Spring Security, Spring Data JPA, MySQL, Flyway
 
-Team project (SWP391) · Fullstack Developer
+Built JWT authentication, recruiter-only posting workflows with ownership checks, and a public jobs API with search, filters, sorting, and pagination. Added database migrations, integration tests, and pull request checks.
 
-- Integrated VNPay checkout and license key generation.
-- Implemented review CRUD with user authorization and business rules.
-- Built coupon validation and server-side discount calculation.
-- Standardized API responses and centralized exception handling.
+### [TALLT — Software Marketplace](https://github.com/longnguyen1904/SWP_Project)
 
-## 📊 GitHub Stats
+A marketplace for digital software purchases and licensing.
+
+**Stack** · Java 21, Spring Boot 3, Spring Data JPA, MySQL, React, VNPay
+
+**Fullstack Developer · SWP391 team project.** Integrated VNPay checkout and license key generation, built review CRUD with authorization and coupon validation with server-side discount calculation, and standardized API responses and exception handling.
+
+### [Learning Management System](https://github.com/dinhlam728/SWD392_Group6_LMS)
+
+An SWD392 team project for course enrollment, lessons, and practice quizzes.
+
+**Stack** · Java 21, Spring Boot, Spring Data JPA, MySQL, React, SePay
+
+Implemented course registration and the SePay payment flow. Added shared API responses and centralized exception handling for the backend.
+
+### [WareMap](https://github.com/DucHM2410/WAREMAP)
+
+A startup team prototype for building 3D warehouse layouts, locating inventory, and tracking lots by earliest expiry (FEFO).
+
+**Stack** · TypeScript, React, Vite, Three.js, React Three Fiber, jsQR
+
+Built a guided QR scanning demo for putting stock away and added carton tracking for warehouse transfers.
+
+## GitHub Stats
 
 <p>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=dinhlam728&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;hide_rank=true" alt="GitHub statistics" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dinhlam728&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=6" alt="Most used languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=dinhlam728&amp;show_icons=true&amp;hide_rank=true&amp;theme=github_dark&amp;card_width=360" />
+    <img width="360" src="https://github-stats-extended.vercel.app/api?username=dinhlam728&amp;show_icons=true&amp;hide_rank=true&amp;theme=default&amp;card_width=360" alt="GitHub statistics for dinhlam728" />
+  </picture>
 </p>
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=dinhlam728&amp;layout=compact&amp;langs_count=5&amp;theme=github_dark&amp;card_width=360" />
+    <img width="360" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dinhlam728&amp;layout=compact&amp;langs_count=5&amp;theme=default&amp;card_width=360" alt="Most used languages across public repositories" />
+  </picture>
+</p>
+
+[Contribution activity on GitHub](https://github.com/dinhlam728?tab=overview)
