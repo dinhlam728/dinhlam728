@@ -37,8 +37,8 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=dinhlam728&amp;show_icons=true&amp;hide_rank=true&amp;theme=github_dark&amp;card_width=360" />
-    <img width="344" align="top" src="https://github-stats-extended.vercel.app/api?username=dinhlam728&amp;show_icons=true&amp;hide_rank=true&amp;theme=default&amp;card_width=360" alt="GitHub statistics for dinhlam728" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=dinhlam728&amp;show_icons=true&amp;hide_rank=true&amp;theme=github_dark&amp;card_width=360&amp;line_height=20" />
+    <img width="344" align="top" src="https://github-stats-extended.vercel.app/api?username=dinhlam728&amp;show_icons=true&amp;hide_rank=true&amp;theme=default&amp;card_width=360&amp;line_height=20" alt="GitHub statistics for dinhlam728" />
   </picture>
   &emsp;<wbr />
   <picture>
