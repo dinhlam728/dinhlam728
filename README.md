@@ -6,66 +6,34 @@
 
 ## Tech Stack
 
-### Backend
+**Backend**
 
-![Java, Spring, Hibernate, Maven](https://skillicons.dev/icons?i=java,spring,hibernate,maven&theme=dark)
+<p>
+  <img width="160" src="https://skillicons.dev/icons?i=java,spring,hibernate&amp;theme=dark" alt="Java, Spring, Hibernate" />
+  <br />
+  Spring Boot · Spring Data JPA · Spring Security · REST APIs · JWT · Flyway
+</p>
 
-**Java · Spring Boot · Spring MVC · Spring Data JPA · Hibernate · Spring Security**
+**Databases**
 
-REST APIs · JWT · Flyway · Spring JDBC · Lombok
+<p>
+  <img width="132" src="https://skillicons.dev/icons?i=mysql,mongodb,postgres&amp;theme=dark" alt="MySQL, MongoDB, PostgreSQL" />
+  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-A6262E?style=flat-square" alt="Microsoft SQL Server" />
+  <br />
+  <sub>MongoDB and PostgreSQL (basic)</sub>
+</p>
 
-### Databases
+**Frontend (supporting skills)**
 
-MySQL · Microsoft SQL Server · MongoDB (basic) · PostgreSQL (basic)
+<p>
+  <img width="272" src="https://skillicons.dev/icons?i=react,ts,js,html,css,bootstrap&amp;theme=dark" alt="React, TypeScript, JavaScript, HTML, CSS, Bootstrap" />
+</p>
 
-### Frontend (supporting skills)
+**Development Tools**
 
-React · TypeScript · JavaScript · HTML · CSS · Bootstrap · React Router · Thymeleaf
-
-### Development Tools
-
-Maven · JUnit · Git · GitHub · GitHub Actions · GitHub Desktop · Postman · IntelliJ IDEA · VS Code
-
-### Backend Knowledge
-
-- **Spring and persistence** — IoC, dependency injection, MVC, JPA mapping, ORM
-- **API design** — DTOs, validation, centralized error handling, filtering, pagination, sorting
-- **API security and testing** — Authentication, role-based authorization, integration testing
-- **Coursework** — OpenAPI/Swagger, API versioning, Spring Data MongoDB
-
-## Projects
-
-### [TalentHub](https://github.com/dinhlam728/TalentHub)
-
-An applicant tracking system in development for a single company. The backend handles candidate accounts, recruiter job postings, and public job search. Candidate profiles and applications are planned.
-
-**Stack** · Java 25, Spring Boot 4, Spring Security, Spring Data JPA, MySQL, Flyway
-
-Built JWT authentication, recruiter-only posting workflows with ownership checks, and a public jobs API with search, filters, sorting, and pagination. Added database migrations, integration tests, and pull request checks.
-
-### [TALLT — Software Marketplace](https://github.com/longnguyen1904/SWP_Project)
-
-A marketplace for digital software purchases and licensing.
-
-**Stack** · Java 21, Spring Boot 3, Spring Data JPA, MySQL, React, VNPay
-
-**Fullstack Developer · SWP391 team project.** Integrated VNPay checkout and license key generation, built review CRUD with authorization and coupon validation with server-side discount calculation, and standardized API responses and exception handling.
-
-### [Learning Management System](https://github.com/dinhlam728/SWD392_Group6_LMS)
-
-An SWD392 team project for course enrollment, lessons, and practice quizzes.
-
-**Stack** · Java 21, Spring Boot, Spring Data JPA, MySQL, React, SePay
-
-Implemented course registration and the SePay payment flow. Added shared API responses and centralized exception handling for the backend.
-
-### [WareMap](https://github.com/DucHM2410/WAREMAP)
-
-A startup team prototype for building 3D warehouse layouts, locating inventory, and tracking lots by earliest expiry (FEFO).
-
-**Stack** · TypeScript, React, Vite, Three.js, React Three Fiber, jsQR
-
-Built a guided QR scanning demo for putting stock away and added carton tracking for warehouse transfers.
+<p>
+  <img width="272" src="https://skillicons.dev/icons?i=maven,git,githubactions,postman,idea,vscode&amp;theme=dark" alt="Maven, Git, GitHub Actions, Postman, IntelliJ IDEA, Visual Studio Code" />
+</p>
 
 ## GitHub Stats
 
