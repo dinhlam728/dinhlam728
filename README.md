@@ -9,31 +9,28 @@
 **Backend**
 
 <p>
-  <img width="160" src="https://skillicons.dev/icons?i=java,spring,hibernate&amp;theme=dark" alt="Java, Spring, Hibernate" />
-  <br />
-  Spring Boot · Spring Data JPA · Spring Security · REST APIs · JWT · Flyway
+  <img src="./assets/backend-frameworks.svg" alt="Java, Spring Boot, Spring Data JPA, Spring Security" />
+  <img src="./assets/backend-services.svg" alt="Hibernate, REST APIs, JWT, Flyway" />
 </p>
 
 **Databases**
 
 <p>
-  <img height="40" src="https://skill-icons-v2.vercel.app/api/icons?i=mysql,mongodb,postgres,sqlserver&amp;theme=dark" alt="MySQL, MongoDB, PostgreSQL, Microsoft SQL Server" />
-  <br />
-  <sub>MongoDB and PostgreSQL (basic)</sub>
+  <img src="./assets/databases.svg" alt="MySQL, MongoDB (basic), PostgreSQL (basic), Microsoft SQL Server" />
 </p>
 
 **Frontend (supporting skills)**
 
 <p>
-  <img height="40" src="https://skillicons.dev/icons?i=react&amp;theme=dark" alt="React" />
-  <img height="40" src="./assets/ts-js.svg" alt="TypeScript and JavaScript" />
-  <img height="40" src="https://skillicons.dev/icons?i=html,css,bootstrap&amp;theme=dark" alt="HTML, CSS, Bootstrap" />
+  <img src="./assets/frontend-languages.svg" alt="React, TypeScript, JavaScript" />
+  <img src="./assets/frontend-web.svg" alt="HTML, CSS, Bootstrap" />
 </p>
 
 **Development Tools**
 
 <p>
-  <img height="40" src="https://skill-icons-v2.vercel.app/api/icons?i=maven,git,swagger,postman,idea,vscode&amp;theme=dark" alt="Maven, Git, Swagger, Postman, IntelliJ IDEA, Visual Studio Code" />
+  <img src="./assets/tools-build-and-api.svg" alt="Maven, Git, Swagger" />
+  <img src="./assets/tools-editors-and-testing.svg" alt="Postman, IntelliJ IDEA, VS Code" />
 </p>
 
 ## GitHub Stats
