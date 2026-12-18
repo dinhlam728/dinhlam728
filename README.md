@@ -6,31 +6,24 @@
 
 ## Tech Stack
 
-**Backend**
-
 <p>
-  <img src="./assets/backend-frameworks.svg" alt="Java, Spring Boot, Spring Data JPA, Spring Security" />
-  <img src="./assets/backend-services.svg" alt="Hibernate, REST APIs, JWT, Flyway" />
+  <strong>Backend</strong><br />
+  <img align="top" src="./assets/backend-frameworks.svg" alt="Java, Spring Boot, Spring Data JPA, Spring Security" /><wbr /><img align="top" src="./assets/backend-services.svg" alt="Hibernate, REST APIs, JWT, Flyway" />
 </p>
 
-**Databases**
-
 <p>
-  <img src="./assets/databases.svg" alt="MySQL, MongoDB, PostgreSQL, Microsoft SQL Server" />
+  <strong>Databases</strong><br />
+  <img align="top" src="./assets/databases.svg" alt="MySQL, MongoDB, PostgreSQL, Microsoft SQL Server" />
 </p>
 
-**Frontend**
-
 <p>
-  <img src="./assets/frontend-languages.svg" alt="React, TypeScript, JavaScript" />
-  <img src="./assets/frontend-web.svg" alt="HTML, CSS, Bootstrap" />
+  <strong>Frontend</strong><br />
+  <img align="top" src="./assets/frontend-languages.svg" alt="React, TypeScript, JavaScript" /><wbr /><img align="top" src="./assets/frontend-web.svg" alt="HTML, CSS, Bootstrap" />
 </p>
 
-**Development Tools**
-
 <p>
-  <img src="./assets/tools-build-and-api.svg" alt="Maven, Git, Swagger, Docker" />
-  <img src="./assets/tools-editors-and-testing.svg" alt="Postman, IntelliJ IDEA, VS Code" />
+  <strong>Development Tools</strong><br />
+  <img align="top" src="./assets/tools-build-and-api.svg" alt="Maven, Git, Swagger, Docker" /><wbr /><img align="top" src="./assets/tools-editors-and-testing.svg" alt="Postman, IntelliJ IDEA, VS Code" />
 </p>
 
 ## GitHub Stats
