@@ -42,7 +42,7 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-contributor-stats.vercel.app/api?username=dinhlam728&amp;limit=5&amp;theme=github_dark&amp;combine_all_yearly_contributions=true&amp;hide_contributor_rank=false&amp;order_by=contributions&amp;custom_title=Top%20Contributed%20Repos" />
-    <img width="440" src="https://github-contributor-stats.vercel.app/api?username=dinhlam728&amp;limit=5&amp;theme=default&amp;combine_all_yearly_contributions=true&amp;hide_contributor_rank=false&amp;order_by=contributions&amp;custom_title=Top%20Contributed%20Repos" alt="Top five public repositories by contribution rank for dinhlam728" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-contribution-card.vercel.app/api?username=dinhlam728&amp;limit=5&amp;theme=github_dark&amp;combine_all_yearly_contributions=true&amp;hide_contributor_rank=false&amp;order_by=contributions&amp;custom_title=Top%20Contributed%20Repos" />
+    <img width="440" src="https://github-contribution-card.vercel.app/api?username=dinhlam728&amp;limit=5&amp;theme=default&amp;combine_all_yearly_contributions=true&amp;hide_contributor_rank=false&amp;order_by=contributions&amp;custom_title=Top%20Contributed%20Repos" alt="Top five public repositories by contribution rank for dinhlam728" />
   </picture>
 </p>
